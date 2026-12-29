@@ -56,7 +56,6 @@ export function FeaturesSection() {
     <section id="features" className="relative py-24 lg:py-32">
       {/* Background */}
       <div className="absolute inset-0 grid-bg opacity-30" />
-      <div className="absolute top-1/2 left-0 h-96 w-96 -translate-y-1/2 rounded-full bg-primary/10 blur-[150px]" />
 
       <div className="relative mx-auto max-w-7xl px-4 lg:px-8">
         {/* Section Header */}
@@ -77,7 +76,7 @@ export function FeaturesSection() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.5, delay: 0.1 }}
-            className="text-3xl font-bold tracking-tight sm:text-4xl lg:text-5xl"
+            className="font-display text-3xl font-bold tracking-wide sm:text-4xl lg:text-5xl"
           >
             <span className="text-balance block text-foreground">Everything You Need to</span>
             <span className="text-balance block text-primary text-glow">Trade with Confidence</span>

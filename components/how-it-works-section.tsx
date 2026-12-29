@@ -2,6 +2,7 @@
 
 import { motion } from "framer-motion"
 import { UserPlus, Wallet, Bell, MessageCircle } from "lucide-react"
+import { CONTACT_TELEGRAM_URL } from "@/lib/links"
 
 const steps = [
   {
@@ -36,9 +37,7 @@ const steps = [
 
 export function HowItWorksSection() {
   return (
-    <section className="relative py-24 overflow-hidden">
-      {/* Background elements */}
-      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-primary/5 via-transparent to-transparent" />
+    <section id="how-it-works" className="relative py-24 overflow-hidden">
       
       <div className="container relative z-10 mx-auto px-4">
         <motion.div
@@ -51,7 +50,7 @@ export function HowItWorksSection() {
           <span className="inline-block px-4 py-1.5 mb-4 text-xs font-semibold tracking-wider text-primary uppercase bg-primary/10 rounded-full border border-primary/20">
             Simple Process
           </span>
-          <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-4">
+          <h2 className="font-display text-3xl md:text-5xl font-bold tracking-wide text-foreground mb-4">
             <span className="text-balance">How It Works</span>
           </h2>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto text-pretty">
@@ -116,10 +115,12 @@ export function HowItWorksSection() {
             Ready to start your trading journey?
           </p>
           <a
-            href="#pricing"
+            href={CONTACT_TELEGRAM_URL}
+            target="_blank"
+            rel="noopener noreferrer"
             className="inline-flex items-center gap-2 px-6 py-3 text-sm font-semibold text-primary-foreground bg-primary rounded-full hover:bg-primary/90 transition-colors duration-300"
           >
-            Join CTRDs Today
+            Message CTRDS on Telegram
           </a>
         </motion.div>
       </div>
