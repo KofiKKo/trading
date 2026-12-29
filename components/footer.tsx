@@ -8,6 +8,8 @@ const siteLinks = [
   { label: "How It Works", href: "#how-it-works" },
   { label: "Features", href: "#features" },
   { label: "Free Group", href: "#free-group" },
+  { label: "Private Chat", href: "#private" },
+  { label: "Our Broker", href: "#broker" },
   { label: "FAQ", href: "#faq" },
 ]
 

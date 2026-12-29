@@ -12,6 +12,8 @@ const navLinks = [
   { href: "#system", label: "The System" },
   { href: "#how-it-works", label: "How It Works" },
   { href: "#free-group", label: "Free Group" },
+  { href: "#private", label: "Private Chat" },
+  { href: "#broker", label: "Broker" },
   { href: "#faq", label: "FAQ" },
 ]
 
