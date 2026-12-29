@@ -1,9 +1,10 @@
 import { Navbar } from "@/components/navbar"
 import { HeroSection } from "@/components/hero-section"
+import { SystemSection } from "@/components/system-section"
 import { HowItWorksSection } from "@/components/how-it-works-section"
 import { FeaturesSection } from "@/components/features-section"
 import { StatsSection } from "@/components/stats-section"
-import { PricingSection } from "@/components/pricing-section"
+import { FreeGroupSection } from "@/components/free-group-section"
 import { TestimonialsSection } from "@/components/testimonials-section"
 import { FAQSection } from "@/components/faq-section"
 import { CTASection } from "@/components/cta-section"
@@ -14,10 +15,11 @@ export default function HomePage() {
     <main className="relative min-h-screen">
       <Navbar />
       <HeroSection />
+      <SystemSection />
       <HowItWorksSection />
       <FeaturesSection />
       <StatsSection />
-      <PricingSection />
+      <FreeGroupSection />
       <TestimonialsSection />
       <FAQSection />
       <CTASection />

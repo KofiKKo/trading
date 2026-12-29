@@ -19,7 +19,7 @@ const testimonials = [
   {
     name: "Marcus J.",
     role: "Swing Trader",
-    content: "The risk management advice alone is worth the subscription. My win rate has improved significantly since joining CTRDs.",
+    content: "The risk management advice alone made joining worth it. My win rate has improved significantly since joining CTRDS.",
     rating: 5,
   },
 ]
@@ -29,7 +29,6 @@ export function TestimonialsSection() {
     <section className="relative py-24 lg:py-32">
       {/* Background */}
       <div className="absolute inset-0 grid-bg opacity-30" />
-      <div className="absolute top-1/2 right-0 h-96 w-96 -translate-y-1/2 rounded-full bg-accent/10 blur-[150px]" />
 
       <div className="relative mx-auto max-w-7xl px-4 lg:px-8">
         <div className="text-center mb-16">
@@ -49,7 +48,7 @@ export function TestimonialsSection() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.5, delay: 0.1 }}
-            className="text-3xl font-bold tracking-tight sm:text-4xl lg:text-5xl"
+            className="font-display text-3xl font-bold tracking-wide sm:text-4xl lg:text-5xl"
           >
             <span className="text-balance block text-foreground">Trusted by Traders</span>
             <span className="text-balance block text-primary text-glow">Worldwide</span>

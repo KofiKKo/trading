@@ -1,159 +1,107 @@
 "use client"
 
+import Image from "next/image"
 import { motion } from "framer-motion"
-import { ArrowRight, Zap, Shield, Clock, Send } from "lucide-react"
+import { ArrowRight, Send, Users } from "lucide-react"
 import { Button } from "@/components/ui/button"
+import { CONTACT_TELEGRAM_URL, FREE_GROUP_TELEGRAM_URL } from "@/lib/links"
 
 export function HeroSection() {
   return (
-    <section className="relative min-h-screen overflow-hidden pt-24 pb-16 lg:pt-32">
-      {/* Background Grid */}
-      <div className="absolute inset-0 grid-bg opacity-50" />
-      
-      {/* Glowing orbs */}
-      <div className="absolute top-1/4 left-1/4 h-96 w-96 rounded-full bg-primary/20 blur-[120px]" />
-      <div className="absolute bottom-1/4 right-1/4 h-64 w-64 rounded-full bg-accent/20 blur-[100px]" />
+    <section className="relative overflow-hidden pt-28 pb-20 lg:pt-36 lg:pb-28">
+      <div className="absolute inset-0 grid-bg opacity-40" aria-hidden="true" />
 
-      <div className="relative mx-auto max-w-7xl px-4 lg:px-8">
-        <div className="text-center">
-          {/* Badge */}
-          <motion.div
+      <div className="relative mx-auto grid max-w-7xl items-center gap-12 px-4 lg:grid-cols-2 lg:px-8">
+        <div className="flex flex-col items-center text-center lg:items-start lg:text-left">
+          <motion.p
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5 }}
-            className="inline-flex items-center gap-2 rounded-full border border-primary/30 bg-primary/10 px-4 py-1.5 text-sm text-primary mb-8"
+            className="mb-6 inline-flex items-center gap-2 rounded-full border border-accent/30 bg-accent/10 px-4 py-1.5 text-sm text-accent"
           >
-            <Zap className="h-4 w-4" />
-            <span>Real-Time Trading Signals</span>
-          </motion.div>
+            <span className="h-2 w-2 rounded-full bg-accent animate-pulse" aria-hidden="true" />
+            Live signals on Telegram
+          </motion.p>
 
-          {/* Headline */}
           <motion.h1
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5, delay: 0.1 }}
-            className="mx-auto max-w-4xl text-4xl font-bold tracking-tight sm:text-5xl md:text-6xl lg:text-7xl"
+            className="flex flex-col"
           >
-            <span className="text-balance block text-foreground">
-              Trade Smarter with
+            <span className="font-display text-7xl font-black tracking-wider text-foreground text-glow sm:text-8xl lg:text-9xl">
+              CTRDS
             </span>
-            <span className="text-balance block text-primary text-glow mt-2">
-              CTRDs Signals
+            <span className="mt-4 font-display text-xl font-bold tracking-[0.45em] text-accent sm:text-2xl">
+              FOREX SIGNALS
             </span>
           </motion.h1>
 
-          {/* Subtitle */}
           <motion.p
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5, delay: 0.2 }}
-            className="mx-auto mt-6 max-w-2xl text-pretty text-lg text-muted-foreground sm:text-xl"
+            className="mt-6 font-display text-xs font-medium tracking-[0.2em] text-muted-foreground sm:text-sm"
           >
-            Join our elite trading community and receive premium forex signals directly to your device. 
-            Maximize your profits with our proven strategies and real-time market analysis.
+            CAPITAL TRADING RESEARCH &amp; DECISION SYSTEM
           </motion.p>
 
-          {/* CTA Buttons */}
-          <motion.div
+          <motion.p
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5, delay: 0.3 }}
-            className="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row"
+            className="mt-6 max-w-xl text-pretty text-lg leading-relaxed text-muted-foreground"
           >
-            <Button
-              size="lg"
-              asChild
-              className="group relative min-w-[200px] overflow-hidden bg-primary text-primary-foreground hover:bg-primary/90"
-            >
-              <a href="https://t.me/CTRDSmgmt" target="_blank" rel="noopener noreferrer">
-                <span className="relative z-10 flex items-center gap-2">
-                  <Send className="h-4 w-4" />
-                  Join on Telegram
-                  <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
-                </span>
-                <div className="absolute inset-0 bg-primary/50 blur-xl" />
+            Every signal starts as research and ends as a clear decision: pair, direction, entry, take profit and
+            stop loss — delivered straight to your phone.
+          </motion.p>
+
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.5, delay: 0.4 }}
+            className="mt-10 flex w-full flex-col gap-4 sm:w-auto sm:flex-row"
+          >
+            <Button size="lg" asChild className="group bg-gold text-gold-foreground hover:bg-gold/90">
+              <a href={FREE_GROUP_TELEGRAM_URL} target="_blank" rel="noopener noreferrer">
+                <Users className="h-4 w-4" />
+                Join the Free Group
+                <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
               </a>
             </Button>
             <Button
               size="lg"
               variant="outline"
               asChild
-              className="min-w-[200px] border-border/50 bg-secondary/50 text-foreground hover:bg-secondary hover:border-primary/50"
+              className="border-primary/50 bg-transparent text-primary hover:bg-primary/10 hover:text-primary"
             >
-              <a href="#pricing">View Pricing</a>
+              <a href={CONTACT_TELEGRAM_URL} target="_blank" rel="noopener noreferrer">
+                <Send className="h-4 w-4" />
+                Message Us
+              </a>
             </Button>
-          </motion.div>
-
-          {/* Trust Indicators */}
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.5, delay: 0.4 }}
-            className="mt-16 flex flex-wrap items-center justify-center gap-8 text-sm text-muted-foreground"
-          >
-            <div className="flex items-center gap-2">
-              <Shield className="h-5 w-5 text-primary" />
-              <span>Secure Platform</span>
-            </div>
-            <div className="flex items-center gap-2">
-              <Clock className="h-5 w-5 text-primary" />
-              <span>24/7 Signal Delivery</span>
-            </div>
-            <div className="flex items-center gap-2">
-              <Zap className="h-5 w-5 text-primary" />
-              <span>Instant Notifications</span>
-            </div>
           </motion.div>
         </div>
 
-        {/* Animated Trading Card */}
         <motion.div
-          initial={{ opacity: 0, y: 40 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.7, delay: 0.5 }}
-          className="mt-16 mx-auto max-w-4xl"
+          initial={{ opacity: 0, scale: 0.9 }}
+          animate={{ opacity: 1, scale: 1 }}
+          transition={{ duration: 0.8, delay: 0.2 }}
+          className="relative mx-auto w-full max-w-md lg:max-w-lg"
         >
-          <div className="relative rounded-2xl border border-border/50 bg-card/50 p-6 backdrop-blur-sm box-glow">
-            <div className="absolute inset-0 rounded-2xl bg-primary/5" />
-            <div className="relative">
-              {/* Signal Card Header */}
-              <div className="flex items-center justify-between mb-6">
-                <div className="flex items-center gap-3">
-                  <div className="h-3 w-3 rounded-full bg-primary animate-pulse" />
-                  <span className="text-sm font-medium text-muted-foreground">EXAMPLE SIGNAL</span>
-                </div>
-                <span className="rounded-full border border-primary/30 bg-primary/10 px-3 py-1 text-xs text-primary">Sample</span>
-              </div>
-
-              {/* Trading Pair */}
-              <div className="grid gap-6 md:grid-cols-3">
-                <div className="space-y-2">
-                  <p className="text-sm text-muted-foreground">Pair</p>
-                  <p className="text-2xl font-bold text-foreground">EUR/USD</p>
-                </div>
-                <div className="space-y-2">
-                  <p className="text-sm text-muted-foreground">Direction</p>
-                  <p className="text-2xl font-bold text-green-500">BUY</p>
-                </div>
-                <div className="space-y-2">
-                  <p className="text-sm text-muted-foreground">Entry Price</p>
-                  <p className="text-2xl font-bold font-mono text-foreground">1.0845</p>
-                </div>
-              </div>
-
-              {/* TP/SL */}
-              <div className="mt-6 grid grid-cols-2 gap-4">
-                <div className="rounded-lg border border-green-500/30 bg-green-500/10 p-4">
-                  <p className="text-xs text-green-500 mb-1">Take Profit</p>
-                  <p className="text-lg font-bold font-mono text-green-500">1.0920</p>
-                </div>
-                <div className="rounded-lg border border-red-500/30 bg-red-500/10 p-4">
-                  <p className="text-xs text-red-500 mb-1">Stop Loss</p>
-                  <p className="text-lg font-bold font-mono text-red-500">1.0800</p>
-                </div>
-              </div>
-            </div>
-          </div>
+          <motion.div
+            animate={{ y: [0, -12, 0] }}
+            transition={{ duration: 6, repeat: Infinity, ease: "easeInOut" }}
+          >
+            <Image
+              src="/ctrds-emblem.png"
+              alt="CTRDS emblem: rising candlesticks and an upward arrow inside a glowing hexagon"
+              width={800}
+              height={800}
+              priority
+              className="h-auto w-full"
+            />
+          </motion.div>
         </motion.div>
       </div>
     </section>

@@ -8,27 +8,31 @@ import { cn } from "@/lib/utils"
 const faqs = [
   {
     question: "How do I receive the trading signals?",
-    answer: "You&apos;ll receive signals instantly via our private Telegram group, email notifications, and through our mobile app. Each signal includes the currency pair, entry price, take profit levels, and stop loss.",
+    answer: "Signals are posted straight to Telegram. Each one includes the currency pair, direction, entry price, take profit levels, and stop loss.",
+  },
+  {
+    question: "What does CTRDS stand for?",
+    answer: "Capital Trading Research & Decision System. Every signal goes through the same process: protect capital, research the market, then make one clear trading decision.",
+  },
+  {
+    question: "Is there a free group?",
+    answer: "Yes. Join our free Telegram group at t.me/CTRDSFREE to see free signals and market updates before you reach out to us.",
+  },
+  {
+    question: "How do I contact you?",
+    answer: "Message us directly on Telegram at t.me/CTRDSmgmt. We'll answer your questions and walk you through getting set up.",
   },
   {
     question: "What is your win rate?",
-    answer: "Our signals have maintained an 85%+ win rate over the past year. We focus on quality over quantity, sending only high-probability setups that our analysts have thoroughly vetted.",
+    answer: "Our signals have maintained an 85%+ win rate over the past year. We focus on quality over quantity, sending only high-probability setups that have been thoroughly researched.",
   },
   {
-    question: "Can I cancel my subscription anytime?",
-    answer: "Yes, you can cancel your subscription at any time with no questions asked. Your access will remain active until the end of your current billing period.",
-  },
-  {
-    question: "Do you provide trading education?",
-    answer: "Yes! Yearly subscribers get access to our trading education library, weekly webinars, and 1-on-1 coaching sessions to help improve your trading skills.",
+    question: "I'm a beginner. Can I still join?",
+    answer: "Absolutely. If you're new to trading, everything will be explained to you, from setting up your broker to placing your first trade.",
   },
   {
     question: "What currency pairs do you cover?",
     answer: "We cover all major forex pairs (EUR/USD, GBP/USD, USD/JPY, etc.) as well as popular minor and exotic pairs. We also occasionally provide signals for gold (XAU/USD) and major indices.",
-  },
-  {
-    question: "Is there a free trial available?",
-    answer: "We offer a 7-day money-back guarantee. If you&apos;re not satisfied with our service within the first 7 days, we&apos;ll provide a full refund.",
   },
 ]
 
@@ -77,7 +81,6 @@ export function FAQSection() {
     <section id="faq" className="relative py-24 lg:py-32">
       {/* Background */}
       <div className="absolute inset-0 grid-bg opacity-30" />
-      <div className="absolute bottom-1/4 left-1/4 h-64 w-64 rounded-full bg-primary/10 blur-[120px]" />
 
       <div className="relative mx-auto max-w-3xl px-4 lg:px-8">
         <div className="text-center mb-16">
@@ -97,7 +100,7 @@ export function FAQSection() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.5, delay: 0.1 }}
-            className="text-3xl font-bold tracking-tight sm:text-4xl lg:text-5xl"
+            className="font-display text-3xl font-bold tracking-wide sm:text-4xl lg:text-5xl"
           >
             <span className="text-balance block text-foreground">Frequently Asked</span>
             <span className="text-balance block text-primary text-glow">Questions</span>
