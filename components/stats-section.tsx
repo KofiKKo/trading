@@ -32,12 +32,12 @@ const stats = [
 
 export function StatsSection() {
   return (
-    <section id="stats" className="relative py-24 lg:py-32">
+    <section id="stats" className="relative py-16 sm:py-24 lg:py-32">
       {/* Background */}
       <div className="absolute inset-0 grid-bg opacity-30" />
 
       <div className="relative mx-auto max-w-7xl px-4 lg:px-8">
-        <div className="text-center mb-16">
+        <div className="mb-10 text-center sm:mb-16">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -61,7 +61,7 @@ export function StatsSection() {
           </motion.h2>
         </div>
 
-        <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="grid grid-cols-2 gap-3 sm:gap-6 lg:grid-cols-4">
           {stats.map((stat, index) => (
             <motion.div
               key={stat.label}
@@ -69,16 +69,16 @@ export function StatsSection() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.5, delay: 0.2 + index * 0.1 }}
-              className="group relative rounded-2xl border border-border/50 bg-card/50 p-8 text-center backdrop-blur-sm transition-all hover:border-primary/50 hover:bg-card/80"
+              className="group relative rounded-2xl border border-border/50 bg-card/50 p-4 text-center backdrop-blur-sm transition-all hover:border-primary/50 hover:bg-card/80 sm:p-8"
             >
               <div className="absolute inset-0 rounded-2xl bg-primary/5 opacity-0 transition-opacity group-hover:opacity-100" />
               <div className="relative">
-                <div className="mx-auto mb-4 inline-flex h-14 w-14 items-center justify-center rounded-xl border border-primary/30 bg-primary/10">
-                  <stat.icon className="h-7 w-7 text-primary" />
+                <div className="mx-auto mb-3 inline-flex h-10 w-10 items-center justify-center rounded-xl border border-primary/30 bg-primary/10 sm:mb-4 sm:h-14 sm:w-14">
+                  <stat.icon className="h-5 w-5 text-primary sm:h-7 sm:w-7" />
                 </div>
-                <p className="font-display text-4xl font-black text-foreground text-glow">{stat.value}</p>
-                <p className="mt-2 text-lg font-semibold text-foreground">{stat.label}</p>
-                <p className="mt-1 text-sm text-muted-foreground">{stat.description}</p>
+                <p className="font-display text-2xl font-black text-foreground text-glow sm:text-4xl">{stat.value}</p>
+                <p className="mt-1 text-sm font-semibold text-foreground sm:mt-2 sm:text-lg">{stat.label}</p>
+                <p className="mt-1 hidden text-sm text-muted-foreground sm:block">{stat.description}</p>
               </div>
             </motion.div>
           ))}

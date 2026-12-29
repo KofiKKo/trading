@@ -53,13 +53,13 @@ const itemVariants = {
 
 export function FeaturesSection() {
   return (
-    <section id="features" className="relative py-24 lg:py-32">
+    <section id="features" className="relative py-16 sm:py-24 lg:py-32">
       {/* Background */}
       <div className="absolute inset-0 grid-bg opacity-30" />
 
       <div className="relative mx-auto max-w-7xl px-4 lg:px-8">
         {/* Section Header */}
-        <div className="text-center mb-16">
+        <div className="mb-10 text-center sm:mb-16">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -99,21 +99,23 @@ export function FeaturesSection() {
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true }}
-          className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3"
+          className="grid gap-3 sm:grid-cols-2 sm:gap-6 lg:grid-cols-3"
         >
           {features.map((feature) => (
             <motion.div
               key={feature.title}
               variants={itemVariants}
-              className="group relative rounded-2xl border border-border/50 bg-card/50 p-6 backdrop-blur-sm transition-all hover:border-primary/50 hover:bg-card/80"
+              className="group relative rounded-2xl border border-border/50 bg-card/50 p-4 backdrop-blur-sm transition-all hover:border-primary/50 hover:bg-card/80 sm:p-6"
             >
               <div className="absolute inset-0 rounded-2xl bg-primary/5 opacity-0 transition-opacity group-hover:opacity-100" />
-              <div className="relative">
-                <div className="mb-4 inline-flex h-12 w-12 items-center justify-center rounded-lg border border-primary/30 bg-primary/10">
-                  <feature.icon className="h-6 w-6 text-primary" />
+              <div className="relative flex items-start gap-4 sm:flex-col sm:gap-0">
+                <div className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-lg border border-primary/30 bg-primary/10 sm:mb-4 sm:h-12 sm:w-12">
+                  <feature.icon className="h-5 w-5 text-primary sm:h-6 sm:w-6" />
                 </div>
-                <h3 className="mb-2 text-lg font-semibold text-foreground">{feature.title}</h3>
-                <p className="text-muted-foreground">{feature.description}</p>
+                <div className="flex flex-col gap-1 sm:gap-2">
+                  <h3 className="text-base font-semibold text-foreground sm:text-lg">{feature.title}</h3>
+                  <p className="text-sm leading-relaxed text-muted-foreground sm:text-base">{feature.description}</p>
+                </div>
               </div>
             </motion.div>
           ))}

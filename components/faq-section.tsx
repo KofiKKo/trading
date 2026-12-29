@@ -78,12 +78,12 @@ export function FAQSection() {
   const [openIndex, setOpenIndex] = useState<number | null>(0)
 
   return (
-    <section id="faq" className="relative py-24 lg:py-32">
+    <section id="faq" className="relative py-16 sm:py-24 lg:py-32">
       {/* Background */}
       <div className="absolute inset-0 grid-bg opacity-30" />
 
       <div className="relative mx-auto max-w-3xl px-4 lg:px-8">
-        <div className="text-center mb-16">
+        <div className="mb-10 text-center sm:mb-16">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}

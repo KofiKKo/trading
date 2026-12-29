@@ -32,9 +32,9 @@ const pillars = [
 
 export function SystemSection() {
   return (
-    <section id="system" className="relative border-y border-border/50 bg-card/40 py-24 lg:py-32">
+    <section id="system" className="relative border-y border-border/50 bg-card/40 py-16 sm:py-24 lg:py-32">
       <div className="relative mx-auto max-w-7xl px-4 lg:px-8">
-        <div className="mb-16 flex flex-col items-center text-center">
+        <div className="mb-10 flex flex-col items-center text-center sm:mb-16">
           <p className="mb-4 font-display text-xs font-medium tracking-[0.3em] text-accent">WHAT CTRDS STANDS FOR</p>
           <h2 className="text-balance font-display text-3xl font-bold tracking-wide text-foreground sm:text-4xl lg:text-5xl">
             One system. <span className="text-primary text-glow">Five letters.</span>
@@ -44,7 +44,7 @@ export function SystemSection() {
           </p>
         </div>
 
-        <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
+        <ul className="grid gap-3 sm:grid-cols-2 sm:gap-4 lg:grid-cols-5">
           {pillars.map((pillar, index) => (
             <motion.li
               key={pillar.letter}
@@ -52,18 +52,20 @@ export function SystemSection() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.5, delay: index * 0.1 }}
-              className="group flex flex-col rounded-2xl border border-border/60 bg-background/60 p-6 transition-colors hover:border-primary/60"
+              className="group flex items-start gap-4 rounded-2xl border border-border/60 bg-background/60 p-4 transition-colors hover:border-primary/60 sm:flex-col sm:gap-0 sm:p-6"
             >
               <span
-                className="font-display text-6xl font-black text-primary text-glow transition-colors group-hover:text-accent"
+                className="w-10 shrink-0 text-center font-display text-5xl font-black leading-none text-primary text-glow transition-colors group-hover:text-accent sm:w-auto sm:text-6xl"
                 aria-hidden="true"
               >
                 {pillar.letter}
               </span>
-              <h3 className="mt-4 font-display text-lg font-bold tracking-wider text-foreground">
-                {pillar.word.toUpperCase()}
-              </h3>
-              <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{pillar.description}</p>
+              <div className="flex flex-col">
+                <h3 className="font-display text-base font-bold tracking-wider text-foreground sm:mt-4 sm:text-lg">
+                  {pillar.word.toUpperCase()}
+                </h3>
+                <p className="mt-1 text-sm leading-relaxed text-muted-foreground sm:mt-2">{pillar.description}</p>
+              </div>
             </motion.li>
           ))}
         </ul>

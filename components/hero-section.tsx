@@ -8,10 +8,10 @@ import { CONTACT_TELEGRAM_URL, FREE_GROUP_TELEGRAM_URL } from "@/lib/links"
 
 export function HeroSection() {
   return (
-    <section className="relative overflow-hidden pt-28 pb-20 lg:pt-36 lg:pb-28">
+    <section className="relative overflow-hidden pt-24 pb-14 sm:pt-28 sm:pb-20 lg:pt-36 lg:pb-28">
       <div className="absolute inset-0 grid-bg opacity-40" aria-hidden="true" />
 
-      <div className="relative mx-auto grid max-w-7xl items-center gap-12 px-4 lg:grid-cols-2 lg:px-8">
+      <div className="relative mx-auto grid max-w-7xl items-center gap-8 px-4 lg:gap-12 lg:grid-cols-2 lg:px-8">
         <div className="flex flex-col items-center text-center lg:items-start lg:text-left">
           <motion.p
             initial={{ opacity: 0, y: 20 }}
@@ -50,7 +50,7 @@ export function HeroSection() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5, delay: 0.3 }}
-            className="mt-6 max-w-xl text-pretty text-lg leading-relaxed text-muted-foreground"
+            className="mt-6 max-w-xl text-pretty text-base leading-relaxed sm:text-lg text-muted-foreground"
           >
             Every signal starts as research and ends as a clear decision: pair, direction, entry, take profit and
             stop loss — delivered straight to your phone.
@@ -60,7 +60,7 @@ export function HeroSection() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5, delay: 0.4 }}
-            className="mt-10 flex w-full flex-col gap-4 sm:w-auto sm:flex-row"
+            className="mt-8 flex w-full flex-col gap-3 sm:mt-10 sm:w-auto sm:flex-row sm:gap-4"
           >
             <Button size="lg" asChild className="group bg-gold text-gold-foreground hover:bg-gold/90">
               <a href={FREE_GROUP_TELEGRAM_URL} target="_blank" rel="noopener noreferrer">
@@ -87,7 +87,7 @@ export function HeroSection() {
           initial={{ opacity: 0, scale: 0.9 }}
           animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 0.8, delay: 0.2 }}
-          className="relative mx-auto w-full max-w-md lg:max-w-lg"
+          className="relative mx-auto w-full max-w-60 sm:max-w-sm md:max-w-md lg:max-w-lg"
         >
           <motion.div
             animate={{ y: [0, -12, 0] }}

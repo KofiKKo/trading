@@ -14,14 +14,14 @@ const perks = [
 
 export function FreeGroupSection() {
   return (
-    <section id="free-group" className="relative py-24 lg:py-32">
+    <section id="free-group" className="relative py-16 sm:py-24 lg:py-32">
       <div className="mx-auto max-w-5xl px-4 lg:px-8">
         <motion.div
           initial={{ opacity: 0, y: 24 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.5 }}
-          className="grid items-center gap-10 rounded-3xl border border-gold/40 bg-card p-8 lg:grid-cols-5 lg:p-12"
+          className="grid items-center gap-10 rounded-3xl border border-gold/40 bg-card p-6 sm:p-8 lg:grid-cols-5 lg:p-12"
         >
           <div className="flex flex-col lg:col-span-3">
             <p className="mb-4 inline-flex w-fit items-center gap-2 rounded-full border border-gold/40 bg-gold/10 px-4 py-1.5 text-sm text-gold">

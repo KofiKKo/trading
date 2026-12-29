@@ -7,7 +7,7 @@ import { CONTACT_TELEGRAM_URL, FREE_GROUP_TELEGRAM_URL } from "@/lib/links"
 
 export function CTASection() {
   return (
-    <section id="contact" className="relative py-24 lg:py-32">
+    <section id="contact" className="relative py-16 sm:py-24 lg:py-32">
       <div className="absolute inset-0 grid-bg opacity-30" aria-hidden="true" />
 
       <div className="relative mx-auto max-w-4xl px-4 lg:px-8">
@@ -16,7 +16,7 @@ export function CTASection() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.5 }}
-          className="flex flex-col items-center rounded-3xl border border-primary/40 bg-card p-8 text-center box-glow lg:p-16"
+          className="flex flex-col items-center rounded-3xl border border-primary/40 bg-card p-6 text-center box-glow sm:p-8 lg:p-16"
         >
           <p className="mb-4 font-display text-xs font-medium tracking-[0.3em] text-accent">GET IN TOUCH</p>
           <h2 className="text-balance font-display text-3xl font-bold tracking-wide text-foreground sm:text-4xl lg:text-5xl">

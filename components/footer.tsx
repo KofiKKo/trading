@@ -22,8 +22,8 @@ export function Footer() {
   return (
     <footer className="relative border-t border-border/50 bg-card/40">
       <div className="mx-auto max-w-7xl px-4 py-12 lg:px-8 lg:py-16">
-        <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-4">
-          <div className="flex flex-col gap-4 lg:col-span-2">
+        <div className="grid grid-cols-2 gap-8 lg:grid-cols-4 lg:gap-10">
+          <div className="col-span-2 flex flex-col gap-4">
             <BrandMark />
             <p className="max-w-sm font-display text-xs tracking-[0.2em] text-muted-foreground">
               CAPITAL TRADING RESEARCH &amp; DECISION SYSTEM

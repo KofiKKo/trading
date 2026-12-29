@@ -37,7 +37,7 @@ const steps = [
 
 export function HowItWorksSection() {
   return (
-    <section id="how-it-works" className="relative py-24 overflow-hidden">
+    <section id="how-it-works" className="relative overflow-hidden py-16 sm:py-24">
       
       <div className="container relative z-10 mx-auto px-4">
         <motion.div
@@ -45,7 +45,7 @@ export function HowItWorksSection() {
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6 }}
           viewport={{ once: true }}
-          className="text-center mb-16"
+          className="mb-10 text-center sm:mb-16"
         >
           <span className="inline-block px-4 py-1.5 mb-4 text-xs font-semibold tracking-wider text-primary uppercase bg-primary/10 rounded-full border border-primary/20">
             Simple Process
@@ -62,7 +62,7 @@ export function HowItWorksSection() {
           {/* Connection line */}
           <div className="absolute top-1/2 left-0 right-0 h-px bg-gradient-to-r from-transparent via-primary/30 to-transparent hidden lg:block" />
           
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+          <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-4">
             {steps.map((step, index) => (
               <motion.div
                 key={step.number}
@@ -81,19 +81,16 @@ export function HowItWorksSection() {
                   </div>
                   
                   {/* Icon */}
-                  <div className="mt-4 mb-4">
-                    <div className="inline-flex items-center justify-center w-14 h-14 rounded-xl bg-primary/10 border border-primary/20 group-hover:bg-primary/20 transition-colors duration-300">
-                      <step.icon className="w-7 h-7 text-primary" />
+                  <div className="mt-2 flex items-start gap-4 lg:mt-4 lg:flex-col">
+                    <div className="inline-flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border border-primary/20 bg-primary/10 transition-colors duration-300 group-hover:bg-primary/20 lg:h-14 lg:w-14">
+                      <step.icon className="h-6 w-6 text-primary lg:h-7 lg:w-7" />
+                    </div>
+
+                    <div className="flex flex-col gap-1 lg:gap-2">
+                      <h3 className="text-lg font-semibold text-foreground lg:text-xl">{step.title}</h3>
+                      <p className="text-sm leading-relaxed text-muted-foreground">{step.description}</p>
                     </div>
                   </div>
-                  
-                  {/* Content */}
-                  <h3 className="text-xl font-semibold text-foreground mb-2">
-                    {step.title}
-                  </h3>
-                  <p className="text-muted-foreground text-sm leading-relaxed">
-                    {step.description}
-                  </p>
                   
                   {/* Glow effect on hover */}
                   <div className="absolute inset-0 rounded-2xl bg-primary/5 opacity-0 group-hover:opacity-100 transition-opacity duration-300 -z-10 blur-xl" />
@@ -109,7 +106,7 @@ export function HowItWorksSection() {
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.4 }}
           viewport={{ once: true }}
-          className="mt-16 text-center"
+          className="mt-10 text-center sm:mt-16"
         >
           <p className="text-muted-foreground mb-4">
             Ready to start your trading journey?

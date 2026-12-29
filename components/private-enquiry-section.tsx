@@ -40,14 +40,14 @@ export function PrivateEnquirySection() {
   }
 
   return (
-    <section id="private" className="relative py-24 lg:py-32">
+    <section id="private" className="relative py-16 sm:py-24 lg:py-32">
       <div className="mx-auto max-w-6xl px-4 lg:px-8">
         <motion.div
           initial={{ opacity: 0, y: 24 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.5 }}
-          className="grid gap-10 rounded-3xl border border-primary/40 bg-card p-8 lg:grid-cols-2 lg:p-12"
+          className="grid gap-10 rounded-3xl border border-primary/40 bg-card p-5 sm:p-8 lg:grid-cols-2 lg:p-12"
         >
           <div className="flex flex-col">
             <p className="mb-4 inline-flex w-fit items-center gap-2 rounded-full border border-primary/40 bg-primary/10 px-4 py-1.5 text-sm text-primary">
